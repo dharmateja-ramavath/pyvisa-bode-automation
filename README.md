@@ -6,7 +6,11 @@ Python script that drives a **Tektronix AFG1022** function generator and a **Tek
 
 *The full bench during a sweep: the script steps the AFG frequency, the scope re-ranges itself at each point, and the laptop logs the results (sped up 5×).*
 
-Videos (2× speed): [bench view 1](media/sweep_bench_view_1.mp4) · [bench view 2](media/sweep_bench_view_2.mp4) · [close-up of the instruments during the U3 sweep](media/sweep_closeup_U3.mp4)
+
+https://github.com/user-attachments/assets/0ba0f67c-1024-4f15-a234-999063e0b933
+
+<img width="480" height="270" alt="bench_sweep" src="https://github.com/user-attachments/assets/304f11f2-7e27-4e1a-91a6-56d4557fc4d9" />
+
 
 ---
 
