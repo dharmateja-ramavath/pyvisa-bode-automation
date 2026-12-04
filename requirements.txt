@@ -1,0 +1,3 @@
+pyvisa>=1.13
+numpy
+matplotlib
